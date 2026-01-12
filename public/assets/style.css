@@ -1,0 +1,16 @@
+:root { --glass: rgba(255, 255, 255, 0.2); }
+body { font-family: 'Poppins', sans-serif; transition: all 0.3s; }
+.card-mewah {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+.card-mewah:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+.navbar {
+    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.8) !important;
+}
